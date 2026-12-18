@@ -11,7 +11,6 @@
 ## Services
 - Boat rental service
 - Boat tour agency
-- Service establishment
 
 ## Guides
 - [Luxury Yacht Charters Puerto Vallarta](https://local-business-guides.github.io/charter-yachts-vallarta-puerto-vallarta/luxury-yacht-charters-puerto-vallarta/): Luxury Yacht Charters Puerto Vallarta with crew and personal planning. Prepare your private outing in Puerto Vallarta with clear questions and a checklist.
